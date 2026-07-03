@@ -1,0 +1,6 @@
+{
+  "name": "AquaHarvest Precision",
+  "description": "An interactive, award-winning educational platform and live simulator for smart closed-loop aquaponic systems, showcasing biosensors, nitrogen chemistry, and sustainable agricultural engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
